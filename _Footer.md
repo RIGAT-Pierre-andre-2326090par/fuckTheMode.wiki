@@ -1,0 +1,2 @@
+<p align="center"> <strong><a href="https://github.com/RIGAT-Pierre-andre-2326090par/fuckTheMode">fuckTheMode</a></strong> · Built with HTML &amp; CSS · © 2025 <a href="https://github.com/RIGAT-Pierre-andre-2326090par">RIGAT-Pierre-andre-2326090par</a><br> 
+<a href="https://github.com/RIGAT-Pierre-andre-2326090par/fuckTheMode/issues">Report an issue</a> </p>
